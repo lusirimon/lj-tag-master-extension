@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "TegMajstro",
+  "version": "8.0",
+  "description": "Комбайн для организации хештегов LJ",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*.livejournal.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.livejournal.com/rsearch/*",
+        "https://*.livejournal.com/editjournal.bml*"
+      ],
+      "js": ["TegMajstro.js"]
+    }
+  ]
+}
