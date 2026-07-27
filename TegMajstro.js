@@ -145,17 +145,19 @@
                 <div id="downloadLink"></div>
             </div>
             
-            <!-- Вкладка: Загрузка размеченного файла -->
-            <div id="organizerPanel" style="padding:10px; display:none;">
-                <h3 style="margin-top:0;">📋 Загрузка разметки</h3>
-                
-                <div style="background:#e3f2fd; padding:8px; margin-bottom:10px; border-radius:3px; font-size:11px;">
-                    <strong>Инструкция:</strong><br>
-                    1. Откройте <code>Organizer_for_Master.HTML</code><br>
-                    2. Загрузите и разметьте теги<br>
-                    3. Экспортируйте файл<br>
-                    4. Загрузите сюда для передачи в редактор
-                </div>
+                      <!-- Вкладка: Загрузка размеченного файла -->
+<div id="organizerPanel" style="padding:10px; display:none;">
+    <h3 style="margin-top:0;">📋 Загрузка разметки</h3>
+    
+    <div style="background:#e3f2fd; padding:10px; margin-bottom:10px; border-radius:5px; font-size:11px; line-height:1.4;">
+        <strong>ℹ️ Как размечать файл <code>hashtags.txt</code>:</strong>
+        <ul style="margin:5px 0 0 15px; padding:0;">
+            <li><code>#тег (-)</code> — удаление тега из записей</li>
+            <li><code>#тег (#новый)</code> — замена тега на новый</li>
+            <li><code>#тег (+категория)</code> — добавление категории</li>
+            <li><code>#тег ()</code> — оставить без изменений</li>
+        </ul>
+    </div>
                 
                 <label>Загрузить hashtags_processed.txt:<br>
                 <input type="file" id="uploadFile" accept=".txt" style="width:100%; margin-top:5px;">
